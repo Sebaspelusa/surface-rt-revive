@@ -264,6 +264,18 @@ Este repositorio en particular se publica bajo **CC BY 4.0**: úsalo, cámbialo,
 
 ---
 
+## Lector propio: SurfaceLector
+
+En [`apps/lector/`](apps/lector/) va el lector hecho en casa para esta tablet:
+EPUB/FB2/HTML/TXT con diccionario offline en español e inglés→español
+(tocar una palabra muestra su significado), teclado en pantalla para buscar,
+fuente a elegir por libro y reanudación automática donde ibas.
+Incluye el `.exe` firmado listo para copiar y los scripts para generar
+los diccionarios y convertir PDF a TXT en el PC. Detalles en
+[`apps/lector/README.md`](apps/lector/README.md).
+
+---
+
 ## Sobre este proyecto
 
 Escrito para que **cualquier persona con una Surface RT 1 vieja** la convierta en un lector de libros en vez de tirarla a la basura. Proyecto en español, pensado para Latinoamérica.
